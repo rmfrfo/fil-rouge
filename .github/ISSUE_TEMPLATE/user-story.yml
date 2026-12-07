@@ -1,0 +1,37 @@
+name: User story
+description: Décrire un besoin du point de vue d'un utilisateur
+labels: ["user story"]
+body:
+  - type: input
+    id: role
+    attributes:
+      label: En tant que
+      placeholder: "employé, manager, RH, administrateur système"
+    validations:
+      required: true
+  - type: input
+    id: besoin
+    attributes:
+      label: Je veux
+    validations:
+      required: true
+  - type: input
+    id: benefice
+    attributes:
+      label: Afin de
+    validations:
+      required: true
+  - type: textarea
+    id: criteres
+    attributes:
+      label: Critères d'acceptation
+      description: Un critère par ligne, vérifiable, au format Étant donné / Quand / Alors.
+      value: "- "
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes, dépendances, maquette associée
+    validations:
+      required: false
